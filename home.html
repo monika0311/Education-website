@@ -1,0 +1,34 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Us| EDU Website</title>
+  <link rel="stylesheet" href="edu.css">
+</head>
+<body class="blue">
+    <header class="navbar">   
+        <div class="logo">EDU</div>
+    </header>
+        <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section class="content">
+    <h1>Welcome to Home Page</h1>
+    <p>This is the Home Page with Blue Theme.</p>
+  </section>
+  <script>
+    document.querySelectorAll("nav a").forEach(link => {
+     link.addEventListener("click", function() {
+      alert("You clicked on " + this.textContent);
+      });
+    });
+  </script>
+
+</body>
+</html>

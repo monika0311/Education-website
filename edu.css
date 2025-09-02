@@ -1,0 +1,291 @@
+ * { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero-text button {
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero-image .image-placeholder {
+    width: 300px;
+    height: 200px;
+    background-color: rgba(255,255,255,0.8);
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f9f9f9;
+    padding: 20px 0;
+}
+
+.card {
+    text-align: center;
+    max-width: 200px;
+}
+
+.card-img {
+    width: 100%;
+    height: 100px;
+    background-color: #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px; 
+    background-color: #555;
+}
+.card-img {
+  width: 100%;
+  height: 120px;        /* chahein to 150/180 bhi kar sakti ho */
+  border-radius: 8px;
+  overflow: hidden;     /* image box ke andar crop/fill rahe */
+  margin-bottom: 10px;
+  /* background-color: #555;  <-- optional, chahein to hata dein */
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* image nicely fit/crop ho */
+  display: block;
+}
+
+.theme-blue .navbar,
+.theme-blue .hero,
+.theme-blue .hero-text button {
+    background-color: #1E73BE;
+}
+
+.theme-orange .navbar,
+.theme-orange .hero,
+.theme-orange .hero-text button {
+    background-color: #F46A1B;
+}
+
+.theme-green .navbar,
+.theme-green .hero,
+.theme-green .hero-text button {
+    background-color: #2E8B57;
+}
+
+.theme-purple .navbar,
+.theme-purple .hero,
+.theme-purple .hero-text button {
+    background-color: #6A4FBF;
+}
+
+.theme-white .navbar,
+.theme-white .hero {
+    background-color: #fff;
+    color: black;
+}
+
+/* .theme-white .navbar nav a {
+    color: black;
+}
+
+.theme-white .hero-text button 
+{
+    background-color: #333;
+    color: white;
+} */
+
+/* nav a.active {
+    border-bottom: 2px solid yellow;
+    color: yellow;
+}  */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+nav {
+  padding: 15px;
+  text-align: right;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+nav a.active {
+  color: yellow;
+  border-bottom: 2px solid yellow;
+}
+
+.content {
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  color: #333;
+}
+
+/* ========================
+   THEME COLORS
+======================== */
+
+/* Home – Blue */
+body.blue nav {
+  background: #0077cc;
+}
+
+/* About – Green */
+body.green nav {
+  background: #2ecc71;
+}
+
+/* Services – Orange */
+body.orange nav {
+  background: #e67e22;
+}
+
+/* Contact – Purple */
+body.purple nav {
+  background: #8e44ad;
+}
+ /* .card-img {
+  width: 100%;
+  height: 120px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* image box ke andar fit ho jayegi */
+/* } */ 
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer p {
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+
+  nav {
+    text-align: center;
+  }
+}
+.theme-switcher {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 5px;
+}
+.about-content {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.about-content h2 {
+  margin-top: 30px;
+  color: #333;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+.member img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #1976d2; /* Blue background */
+  color: white;
+  padding: 50px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-image image {
+  width: 350px;   /* image size adjust */
+  border-radius: 10px; /* thoda rounded corner */
+}
+

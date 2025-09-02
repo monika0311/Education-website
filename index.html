@@ -1,0 +1,75 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themed Landing Page</title>
+    <link rel="stylesheet" href="edu.css">
+</head>
+<body class="theme-blue">
+    <header class="navbar">
+        <div class="logo">EDU</div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="Services.html">Services</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+       
+        <select id="theme-selector">
+            <option value="theme-blue">Blue</option>
+            <option value="theme-orange">Orange</option>
+            <option value="theme-green">Green</option>
+            <option value="theme-purple">Purple</option>
+            <option value="theme-white">White</option>
+        </select>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to <br> EDU Website</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button>Learn More</button>
+        </div>
+        <div class="hero-image">
+            <img src="images/online-study.jpg" alt="Online Study"><!-- <div class="image-placeholder"></div> -->
+        </div>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <div class="card-img">
+                <img src="images/books.jpg" alt="Books">
+            </div>
+            <h3>Lorem Ipsum</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="card">
+            <div class="card-img">
+                 <img src="images/students.jpg" alt="Students studying">
+            </div>
+            <h3>User Bags</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        <div class="card">
+            <div class="card-img">
+                 <img src="images/online-study.jpg" alt="Online learning">
+            </div>
+            <h3>Lorem Ipsum</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+    </section>
+    <script>
+        const themeSelector = document.getElementById("theme-selector");
+        const body = document.body;
+
+        themeSelector.addEventListener("change", function() {
+            body.className = this.value;
+        });
+    </script>
+    <footer>
+  <p>&copy; 2025 EDU Website. All rights reserved.</p>
+</footer>
+
+</body>
+</html> 
